@@ -5,9 +5,13 @@ It helps organizations store, update, view, and delete employee details such as 
 
 ##Team Member
 1.Payal Gonate
+
 2.Mayuri Ghodake
+
 3.Gayatri Jagzap
+
 4.Aditi Gore
+
 5.Sakshi Kolhe
 
 ##Tools Used
